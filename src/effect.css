@@ -1,0 +1,31 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Arial", sans-serif;
+}
+
+body{
+    margin:20px auto;
+    max-width:600px;
+    display:flex;
+    min-height:100vh;
+    margin:30px;
+    background:#222;
+    color:#fff;
+}
+
+.button{
+    background:#fff;
+    color:#222;
+    border-radius:8px;
+    height:40px;
+    width:200px;
+
+}
+
+.header{
+    color:#fff;
+    font-size:24px;
+    margin-bottom:10px;
+}
