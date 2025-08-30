@@ -1,0 +1,24 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 10px;
+    font-family: "Arial", sans-serif;
+}
+
+body{
+    max-width:600px;
+    display:flex;
+    background:#200144;
+    color:#fff;
+    align-items:center;
+    justify-content:center
+}
+.container button{
+    background:#fff;
+    color:black;
+    height:40px;
+    width:100%;
+    border-radius:4px;
+    font-size:15px;
+    resize:none;
+}
